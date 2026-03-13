@@ -16,7 +16,7 @@ services:
 
   db:
     image: postgres:16
-    container_name: petstagram_db
+    container_name: petstagram_2026
     restart: always
     environment:
       POSTGRES_DB: petstagram_2026
