@@ -1,4 +1,3 @@
-Dockerfile
 # Base image
 FROM python:3.12-slim
 # Create app directory
